@@ -1,0 +1,7 @@
+# 樹莓派端相依套件（PyTorch 採官方 CPU 版來源，同 Lab9）
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+ultralytics==8.4.220
+flask
+RPi.GPIO
